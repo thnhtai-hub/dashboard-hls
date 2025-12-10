@@ -1,0 +1,5 @@
+{
+  "name": "Dashboard Quản lý học liệu số",
+  "description": "A dashboard for Education Department Directors to monitor digital learning material contributions, approvals, and participation across educational units.",
+  "requestFramePermissions": []
+}
